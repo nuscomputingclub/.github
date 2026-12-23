@@ -1,20 +1,20 @@
 ## NUS Students' Computing Club
 
-This is where the club's tech team works in the open. We look after [nuscomputing.com](https://www.nuscomputing.com) and build the tools other parts of the club need.
+We're the club's tech team. We run [nuscomputing.com](https://www.nuscomputing.com) and build things the rest of the club needs.
 
 ### What we're working on
 
-- **[Club website](https://github.com/nuscomputingclub/comclub-website-2026)**: getting it ready for v2.0. You can follow along on the [project board](https://github.com/orgs/nuscomputingclub/projects/1).
-- **RFP system**: a simpler way for members to claim back what they spend on club events. The code is private because claims have personal details in them.
+- **[Club website](https://github.com/nuscomputingclub/comclub-website-2026)**: we're working on v2.0. Here's the [project board](https://github.com/orgs/nuscomputingclub/projects/1).
+- **RFP system**: an easier way to get your money back after buying something for the club. This one's private, because claims have people's personal details in them.
 
 ### Want to help?
 
-Found something broken, or have an idea for the site? [Open an issue](https://github.com/nuscomputingclub/comclub-website-2026/issues/new/choose). Pull requests are welcome from anyone in SoC.
+We take pull requests from everyone, whether you're in the club or not. Pick an [open issue](https://github.com/nuscomputingclub/comclub-website-2026/issues), or [tell us](https://github.com/nuscomputingclub/comclub-website-2026/issues/new/choose) if something's broken or you have an idea. [Here's how to send one](https://github.com/nuscomputingclub/.github/blob/main/CONTRIBUTING.md).
 
 ### Older projects
 
-Work from earlier committees is still at [NUSComputingDev](https://github.com/NUSComputingDev). Two worth knowing about are [finsec-rfp-form](https://github.com/NUSComputingDev/finsec-rfp-form), the 24th MC's plan for an RFP form, and [comclub-website-2024-backend](https://github.com/NUSComputingDev/comclub-website-2024-backend), an unfinished backend for the site.
+Past committees kept their code at [NUSComputingDev](https://github.com/NUSComputingDev). The 24th MC started an [RFP form](https://github.com/NUSComputingDev/finsec-rfp-form) there, and there's also a half-built [backend for the website](https://github.com/NUSComputingDev/comclub-website-2024-backend) from 2024.
 
 ---
 
-Reach us at techlead@nuscomputing.com.
+Email us at techlead@nuscomputing.com.
